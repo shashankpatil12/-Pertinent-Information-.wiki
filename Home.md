@@ -25,3 +25,17 @@ Agricultural marketing still continues to be in bad shape in rural India. In the
 8. Scarcity of capital:
 Agriculture is an important industry and like all other industries, it also requires capital. The role of capital input is becoming more and more important with the advancement of farm technology. Since the agriculturists’ capital is locked up in his lands and stocks, he is obliged to borrow money for stimulating the tempo of agricultural production.
 
+Some existing solutions to the problem of agri mechanization are
+
+1.Tractor
+2.Rotors
+3.Seed sowing machine
+4.Harvesting machine  ....etc
+
+Components & sub-components needed for this project
+
+|SL NO.|COMPONENTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|
+|----|----|----|
+|1.|Motors||
+|2.|Wires|For electrical connections|
+|3.|Battery|For power supply|
