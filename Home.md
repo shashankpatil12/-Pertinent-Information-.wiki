@@ -28,8 +28,11 @@ Agriculture is an important industry and like all other industries, it also requ
 Some existing solutions to the problem of agri mechanization are
 
 1.Tractor
+
 2.Rotors
+
 3.Seed sowing machine
+
 4.Harvesting machine  ....etc
 
 Components & sub-components needed for this project
